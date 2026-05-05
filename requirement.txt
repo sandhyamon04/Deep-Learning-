@@ -1,0 +1,22 @@
+# Smart Dustbin Overflow Detector — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Deep learning
+tensorflow==2.13.0
+
+# Web framework (Flask API)
+flask==3.0.3
+werkzeug==3.0.3
+
+# Streamlit UI
+streamlit==1.35.0
+
+# Image processing
+opencv-python==4.9.0.80
+numpy==1.24.3
+matplotlib==3.8.4
+
+# ML metrics (Precision, Recall, F1, Confusion Matrix, ROC)
+scikit-learn==1.4.2
+
+# Optional: for faster model loading
